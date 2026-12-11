@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100vh;
+    width: 100%;
+  }
+
+  body {
+    background-color: #090a0f;
+    color: #f8fafc;
+    overflow-x: hidden;
+  }
+}
+
+.marquee-wrapper:hover .animate-marquee {
+  animation-play-state: paused;
+}
