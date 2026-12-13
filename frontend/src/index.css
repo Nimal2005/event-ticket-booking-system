@@ -20,3 +20,61 @@
 .marquee-wrapper:hover .animate-marquee {
   animation-play-state: paused;
 }
+@keyframes categoryFloatSlow {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+  }
+  50% {
+    transform: translateY(-10px) scale(1.03);
+  }
+}
+
+@keyframes categoryFloatBadge {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(3deg);
+  }
+}
+
+@keyframes categoryEqBar {
+  0%, 100% {
+    transform: scaleY(0.42);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.category-float-slow {
+  animation: categoryFloatSlow 7s ease-in-out infinite;
+}
+
+.category-float-medium {
+  animation: categoryFloatSlow 5.2s ease-in-out infinite reverse;
+}
+
+.category-float-badge {
+  animation: categoryFloatBadge 4.4s ease-in-out infinite;
+}
+
+.category-eq-bar {
+  transform-origin: bottom;
+  animation: categoryEqBar 1.25s ease-in-out infinite;
+}
+
+.category-eq-bar-delayed {
+  transform-origin: bottom;
+  animation: categoryEqBar 1.25s ease-in-out 0.35s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .category-float-slow,
+  .category-float-medium,
+  .category-float-badge,
+  .category-eq-bar,
+  .category-eq-bar-delayed {
+    animation: none !important;
+  }
+}
